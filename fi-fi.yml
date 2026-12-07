@@ -39,23 +39,23 @@ gui:
     flag:
       name: "Flag"
       description:
-        - "&fNäytä anticheat flagit"
+        - "Näytä anticheat flagit"
     kick:
       name: "Kick"
       description:
-        - "&Laita kick pois/päälle"
+        - "Laita kick pois/päälle"
     damage:
       name: "Vahinko"
       description:
-        - "&fLaita vahinko pois/päälle"
+        - "Laita vahinko pois/päälle"
     hunger:
       name: "Nälkä"
       description:
-        - "&fLaita nälkä pois/päälle"
+        - "Laita nälkä pois/päälle"
     allowat:
       name: "AllowAT"
       description:
-        - "&fAnna muiden pelaajien tägätä sinut chatissä"
+        - "Anna muiden pelaajien tägätä sinut chatissä"
   warp:
     title: "Warp valikko"
     world: "Maailma"

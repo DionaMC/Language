@@ -40,7 +40,7 @@ gui:
     flag:
       name: "Flagga"
       description:
-        - "&fVisa anticheat flaggor"
+        - "Visa anticheat flaggor"
     kick:
       name: "Kick"
       description:
@@ -48,15 +48,15 @@ gui:
     damage:
       name: "Skada"
       description:
-        - "&fAktivera/deaktivera Skada"
+        - "Aktivera/deaktivera Skada"
     hunger:
       name: "Svält"
       description:
-        - "&fAktivera/deaktivera Svält"
+        - "Aktivera/deaktivera Svält"
     allowat:
       name: "Omnämnanden"
       description:
-        - "&fTillåt andra spelare att nämna dig i chatten"
+        - "Tillåt andra spelare att nämna dig i chatten"
   warp:
     title: "Warp Meny"
     world: "Världen"

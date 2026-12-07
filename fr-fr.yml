@@ -35,23 +35,23 @@ gui:
     flag:
       name: "Notifications"
       description:
-        - "&fAffiche les notifications de l'anti-triche"
+        - "Affiche les notifications de l'anti-triche"
     kick:
       name: "Exclusion"
       description:
-        - "&fActive/désactive les exclusions par l'anti-triche"
+        - "Active/désactive les exclusions par l'anti-triche"
     damage:
       name: "Dégâts"
       description:
-        - "&fActive/désactive les dégâts"
+        - "Active/désactive les dégâts"
     hunger:
       name: "Faim"
       description:
-        - "&fActive/désactive la faim"
+        - "Active/désactive la faim"
     allowat:
       name: "Mention"
       description:
-        - "&fAutorise les joueurs à vous mentionner dans le chat."
+        - "Autorise les joueurs à vous mentionner dans le chat."
   warp:
     title: "Téléporation"
     world: "Monde"

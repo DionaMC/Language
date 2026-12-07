@@ -40,23 +40,23 @@ gui:
     flag:
       name: "Bayrak"
       description:
-        - "&fAntik bayrakları göster"
+        - "Antik bayrakları göster"
     kick:
       name: "Tekme"
       description:
-        - "&fTekmeleri Etkinleştir/Devre Dışı Bırak"
+        - "Tekmeleri Etkinleştir/Devre Dışı Bırak"
     damage:
       name: "Hasar"
       description:
-        - "&fHasarı Etkinleştir/Devre Dışı Bırak"
+        - "Hasarı Etkinleştir/Devre Dışı Bırak"
     hunger:
       name: "Açlık"
       description:
-        - "&fAçlığı Etkinleştir/Devre Dışı Bırak"
+        - "Açlığı Etkinleştir/Devre Dışı Bırak"
     allowat:
       name: "Vahiyler"
       description:
-        - "&fDiğer oyuncuların sohbette sizden bahsetmesine izin verin"
+        - "Diğer oyuncuların sohbette sizden bahsetmesine izin verin"
   warp:
     title: "Warp menüsü"
     world: "Dünya"

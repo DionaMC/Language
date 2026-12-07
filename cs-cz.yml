@@ -42,23 +42,23 @@ gui:
     flag:
       name: "Flag"
       description:
-        - "&fUkázat AntiCheat flagy"
+        - "Ukázat AntiCheat flagy"
     kick:
       name: "Kick"
       description:
-        - "&fZapnout/vypnout kicky"
+        - "Zapnout/vypnout kicky"
     damage:
       name: ""
       description:
-        - "&fZapnout/vypnout poškození"
+        - "Zapnout/vypnout poškození"
     hunger:
       name: "Hlad"
       description:
-        - "&fZapnout/vypnout hlad"
+        - "Zapnout/vypnout hlad"
     allowat:
       name: "Povolit@"
       description:
-        - "&fPovolit ostatním hráču vás označit v chatu"
+        - "Povolit ostatním hráču vás označit v chatu"
   warp:
     title: "Teleportace"
     world: "World"

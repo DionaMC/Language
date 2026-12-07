@@ -42,23 +42,23 @@ gui:
     flag:
       name: "Flag"
       description:
-        - "&fAnticheat flags anzeigen"
+        - "Anticheat flags anzeigen"
     kick:
       name: "Kick"
       description:
-        - "&fAktiviere/Dektiviere kicks"
+        - "Aktiviere/Dektiviere kicks"
     damage:
       name: "Schaden"
       description:
-        - "&fAktiviere/Dektiviere Schaden"
+        - "Aktiviere/Dektiviere Schaden"
     hunger:
       name: "Hunger"
       description:
-        - "&fAktiviere/Dektiviere hunger"
+        - "Aktiviere/Dektiviere hunger"
     allowat:
       name: "Erwaehnungen"
       description:
-        - "&fErlaube es anderen Spielern dich im Chat zu erwaehnen"
+        - "Erlaube es anderen Spielern dich im Chat zu erwaehnen"
   warp:
     title: "Warp menu"
     world: "Welt"

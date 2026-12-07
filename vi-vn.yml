@@ -41,23 +41,23 @@ gui:
     flag:
       name: "Flag"
       description:
-        - "&fHiện flag anticheat"
+        - "Hiện flag anticheat"
     kick:
       name: "Kick"
       description:
-        - "&fBật/Tắt kick"
+        - "Bật/Tắt kick"
     damage:
       name: "Sát thương"
       description:
-        - "&fBật/Tắt Sát thương"
+        - "Bật/Tắt Sát thương"
     hunger:
       name: "Đói"
       description:
-        - "&fBật/Tắt đói"
+        - "Bật/Tắt đói"
     allowat:
       name: "Đề cập"
       description:
-        - "&fCho phép những người chơi khác đề cập bạn"
+        - "Cho phép những người chơi khác đề cập bạn"
   warp:
     title: "Bảng Warp"
     world: "Thế Giới"

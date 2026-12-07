@@ -42,23 +42,23 @@ gui:
     flag:
       name: "Flag"
       description:
-        - "&fMostrar flag do anticheat"
+        - "Mostrar flag do anticheat"
     kick:
       name: "Kick"
       description:
-        - "&fAtivar/desativar o kick"
+        - "Ativar/desativar o kick"
     damage:
       name: "Dano"
       description:
-        - "&fAtivar/desativar o dano"
+        - "Ativar/desativar o dano"
     hunger:
       name: "Fome"
       description:
-        - "&fAtivar/desativar a fome"
+        - "Ativar/desativar a fome"
     allowat:
       name: "AllowAT"
       description:
-        - "&fPermitir que outros jogadores mencionem você no chat"
+        - "Permitir que outros jogadores mencionem você no chat"
   warp:
     title: "Menu de Warps"
     world: "Mundo"

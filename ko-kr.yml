@@ -39,23 +39,23 @@ gui:
     flag:
       name: "감지 정보"
       description:
-        - "&f안티치트 감지 정보를 보여줍니다."
+        - "안티치트 감지 정보를 보여줍니다."
     kick:
       name: "추방"
       description:
-        - "&f추방 활성화/비활성화"
+        - "추방 활성화/비활성화"
     damage:
       name: "데미지"
       description:
-        - "&f데미지 활성화/비활성화"
+        - "데미지 활성화/비활성화"
     hunger:
       name: "배고픔"
       description:
-        - "&f배고픔 활성화/비활성화"
+        - "배고픔 활성화/비활성화"
     allowat:
       name: "멘션 허용"
       description:
-        - "&f다른 플레이어가 당신을 멘션하는것을 허용합니다."
+        - "다른 플레이어가 당신을 멘션하는것을 허용합니다."
   warp:
     title: "워프 메뉴"
     world: "월드"

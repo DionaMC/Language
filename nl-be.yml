@@ -40,23 +40,23 @@ gui:
     flag:
       name: "Flag"
       description:
-        - "&fAnticheat flags laten zien"
+        - "Anticheat flags laten zien"
     kick:
       name: "Kick"
       description:
-        - "&fActiveer/deactiveer kick"
+        - "Activeer/deactiveer kick"
     damage:
       name: "Schade"
       description:
-        - "&fActiveer/deactiveer damage"
+        - "Activeer/deactiveer damage"
     hunger:
       name: "Honger"
       description:
-        - "&fActiveer/deactiveer hunger"
+        - "Activeer/deactiveer hunger"
     allowat:
       name: "PingToestaan"
       description:
-        - "&fSta toe dat mensen je taggen in de chat" 
+        - "Sta toe dat mensen je taggen in de chat" 
   warp:
     title: "Teleporteer menu"
     world: "Wereld"

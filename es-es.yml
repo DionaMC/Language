@@ -43,23 +43,23 @@ gui:
     flag:
       name: "Flags"
       description:
-        - "&fMostrar las alertas del anticheat."
+        - "Mostrar las alertas del anticheat."
     kick:
       name: "Expulsar"
       description:
-        - "&fActivar/desactivar las expulsiones."
+        - "Activar/desactivar las expulsiones."
     damage:
       name: "Daño"
       description:
-        - "&fActivar/desactivar el daño."
+        - "Activar/desactivar el daño."
     hunger:
       name: "Hambre"
       description:
-        - "&fActivar/desactivar el hambre."
+        - "Activar/desactivar el hambre."
     allowat:
       name: "Menciones"
       description:
-        - "&fPermitir a otros usuarios mencionarte en el chat."
+        - "Permitir a otros usuarios mencionarte en el chat."
   warp:
     title: "Menú de warps"
     world: "Mundo"

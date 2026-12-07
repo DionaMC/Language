@@ -40,23 +40,23 @@ gui:
     flag:
       name: "Flag"
       description:
-        - "&fPokazuje flagi anticheata"
+        - "Pokazuje flagi anticheata"
     kick:
       name: "Kick"
       description:
-        - "&fWyłącza/Włącza kicki"
+        - "Wyłącza/Włącza kicki"
     damage:
       name: "Damage"
       description:
-        - "&fWyłącza/Włącza obrażenia"
+        - "Wyłącza/Włącza obrażenia"
     hunger:
       name: "Hunger"
       description:
-        - "&fWyłącza/Włącza głód"
+        - "Wyłącza/Włącza głód"
     allowat:
       name: "AllowAT"
       description:
-        - "&fPozwól innym wspomnieć o tobie na chacie"
+        - "Pozwól innym wspomnieć o tobie na chacie"
   warp:
     title: "Warp menu"
     world: "Świat"
